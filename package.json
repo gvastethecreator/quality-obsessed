@@ -11,6 +11,6 @@
     "check": "node scripts/validate-skill.mjs SKILLS/quality-obsessed && node scripts/validate-evals.mjs evals/cases.json && node --test && node scripts/smoke-package.mjs SKILLS/quality-obsessed --root-license LICENSE"
   },
   "devDependencies": {
-    "yaml": "2.9.0"
+    "yaml": "2.9.1"
   }
 }
