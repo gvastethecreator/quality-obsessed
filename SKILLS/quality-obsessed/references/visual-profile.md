@@ -34,6 +34,14 @@ Unless the user explicitly requests a mock-only artifact, exercise main path aga
 artifact_realism: representative-functional-no-placeholders
 ```
 
+## Reference and self-review
+
+A first round of a designed component is a draft, never the final, and new parts get the same care as reworked ones.
+
+- Realistic or reference-driven designs start from real photos, not memory. Compare side by side with a crop at the same scale: proportions, surface, light falloff, contact shadow, pressed motion, line weight against the part.
+- Each variant or technology keeps its own traits; two that read alike, or a generic panel, is a finding.
+- Before showing it: name the five weakest points, fix them, recapture, then make a second pass.
+
 ## Proof
 
 Like-for-like screenshots or recordings. At least one early visual change should be visible without explanatory prose. Check supported narrow/dense layouts, keyboard/focus/touch, and text contrast when those surfaces are in scope. Generated visual horizons are guidance, not evidence; accept one only when feasible in current stack and it translates into named implementation moves.

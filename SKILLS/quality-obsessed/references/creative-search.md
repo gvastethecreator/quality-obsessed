@@ -1,6 +1,6 @@
 # Creative Search
 
-Use only when the user explicitly asks for creative, standout, greenfield, or direction-sensitive work. Direction-selection protocol, not cosmetic polish. Routine fixes, bug repairs, and design-system/conformance work skip it.
+Use only when the user explicitly asks for creative, standout, greenfield, or direction-sensitive work. Direction-selection protocol, not cosmetic polish. Routine fixes, bug repairs, and design-system/conformance work skip it. Exception: a large composed block (many parts on one surface) gets this search on one small scope, three finished directions, and the user picks before the full build.
 
 ## Machine-checkable contract
 
